@@ -186,6 +186,7 @@ export const FOOTER_LINKS = [
       { label: 'No-log Policy', href: '/privacy-policy' },
       { label: 'Term of Service', href: '/terms-of-service' },
       { label: 'Privacy Statement', href: '/privacy-policy' },
+      { label: 'App Privacy Policy', href: '/app-privacy-policy' },
       { label: 'Refund Policy', href: '/refund-policy' }
     ]
   },

@@ -164,11 +164,17 @@ export default function Footer() {
         <div className="w-full h-px bg-[#8000ED] sm:mt-4 mt-2 sm:mb-4 mb-2 opacity-20" />
 
         {/* Bottom Bar: Copyright */}
-        <div className="flex justify-center items-center">
+        <div className="flex flex-col sm:flex-row justify-center items-center gap-3">
           <p className="flex items-center gap-2 sm:text-[14px] text-[12px] text-gray-600 font-medium">
             <span className="sm:w-5 sm:h-5 w-4 h-4 border border-gray-500 rounded-full flex items-center justify-center sm:text-[10px] text-[8px]">C</span>
             {new Date().getFullYear()} Dodge Technologies Ltd. All Rights Reserved.
           </p>
+          <Link
+            href="/privacy-policy"
+            className="inline-flex items-center justify-center px-5 py-2 rounded-full bg-[#8000ED] text-white text-xs sm:text-sm font-semibold hover:bg-[#6b00c7] transition-colors"
+          >
+            Privacy Policy
+          </Link>
         </div>
       </div>
     </footer>
